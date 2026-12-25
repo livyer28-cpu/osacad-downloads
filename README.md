@@ -1,3 +1,33 @@
+# OSACAD — CAO 2D hors ligne pour Android
+
+OSACAD est une application de CAO 2D pour Android. Elle fonctionne sans connexion internet et gère les fichiers DXF/DWG. Elle est faite pour le travail d'ingénierie sur le terrain : dessiner, modifier et vérifier sur un téléphone ou une tablette au lieu de rester attaché à un ordinateur.
+
+## Pour qui
+Ingénieurs, géomètres, techniciens et entrepreneurs qui doivent dessiner ou modifier sur l'appareil, sur le terrain ou là où il n'y a pas d'internet.
+
+## Ce qu'elle fait
+- Dessin et modification 2D, hors ligne.
+- Ouverture de fichiers DXF/DWG.
+- Rapports .osa.
+- OSABIM et IFC4.
+- **AutoLISP :** exécute une grande partie d'AutoLISP hors ligne — listes, paires pointées, chaînes, calculs, defun/lambda/mapcar, getpoint/getreal/getint/getstring/getkword, entsel/ssget/entget/entmod et (command ...) pour les commandes courantes de dessin et de modification. Charge des fichiers `.lsp` depuis l'appareil (400 Ko par fichier). Ce n'est pas l'AutoLISP complet : pas d'ActiveX, pas de 3D, et une fonction non prise en charge arrête le programme avec un message clair et tout ce qu'il a dessiné est annulé.
+
+## Configuration requise
+- Android **7.0** ou plus récent.
+
+## Installation
+1. Téléchargez le fichier APK depuis la page [Releases](../../releases).
+2. Ouvrez le fichier téléchargé. Si Android le demande, autorisez l'installation depuis cette source (Paramètres → Applications → Accès spéciaux → Installer des applications inconnues, puis choisissez le navigateur ou le gestionnaire de fichiers utilisé pour le téléchargement).
+3. Ouvrez l'application et commencez.
+
+## Aide
+Ouvrez une issue ici : [Issues](../../issues) — décrivez le problème ou la question, et joignez une capture d'écran si possible.
+
+## Confidentialité
+[Politique de confidentialité](PRIVACY.md)
+
+---
+
 # OSACAD — تطبيق رسم هندسي (2D CAD) للأندرويد بيشتغل أوفلاين
 
 OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشتغل من غير إنترنت، وبيتعامل مع ملفات DXF/DWG. معمول للشغل الهندسي في الموقع: ترسم وتعدّل وتراجع على الموبايل أو التابلت بدل ما تفضل مربوط بالكمبيوتر.
@@ -10,6 +40,7 @@ OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشت
 - فتح وملفات DXF/DWG.
 - تقارير بصيغة .osa.
 - OSABIM و IFC4.
+- **AutoLISP:** بيشغّل جزء كبير من AutoLISP أوفلاين — قوائم وdotted pairs ونصوص وحسابات، وdefun/lambda/mapcar، وgetpoint/getreal/getint/getstring/getkword، وentsel/ssget/entget/entmod، و(command ...) لأوامر الرسم والتعديل الشائعة. وبتستورد ملفات `.lsp` من الجهاز (بحد أقصى ٤٠٠ كيلوبايت للملف). مش AutoLISP كامل: مفيش ActiveX ولا 3D، وأي دالة مش مدعومة بتوقف البرنامج برسالة واضحة وكل اللي رسمه بيتلغى.
 
 ## المتطلبات
 - أندرويد **7.0** أو أحدث.
@@ -39,6 +70,7 @@ Engineers, surveyors, technicians and contractors who need to draw or edit on th
 - Opens DXF/DWG files.
 - .osa reports.
 - OSABIM and IFC4.
+- **AutoLISP:** runs a large part of AutoLISP offline — lists, dotted pairs, strings, maths, defun/lambda/mapcar, getpoint/getreal/getint/getstring/getkword, entsel/ssget/entget/entmod, and (command ...) for the common draw and edit commands. It loads `.lsp` files from the device (400 KB per file). It is not full AutoLISP: no ActiveX, no 3D, and an unsupported function stops the program with a clear message and everything it drew is undone.
 
 ## Requirements
 - Android **7.0** or newer.
