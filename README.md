@@ -1,57 +1,55 @@
 # OSACAD — تطبيق رسم هندسي (2D CAD) للأندرويد بيشتغل أوفلاين
 
-OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشتغل من غير إنترنت، وبيتعامل مع ملفات DXF/DWG. معمول للشغل الهندسي في الموقع: رسم وتعديل ومراجعة على الموبايل أو التابلت بدل ما تفضل مربوط بالكمبيوتر.
+OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشتغل من غير إنترنت، وبيتعامل مع ملفات DXF/DWG. معمول للشغل الهندسي في الموقع: ترسم وتعدّل وتراجع على الموبايل أو التابلت بدل ما تفضل مربوط بالكمبيوتر.
 
 ## لمين
-مهندسين ومساحين وفنيين ومقاولين بيحتاجوا يرسموا أو يعدّلوا على الجهاز في الموقع أو في مكان مفيش فيه نت.
+مهندسين ومساحين وفنيين ومقاولين بيحتاجوا يرسموا أو يعدّلوا على الجهاز في الموقع، أو في مكان مفيش فيه نت.
+
+## بيعمل إيه
+- رسم وتعديل ثنائي الأبعاد من غير إنترنت.
+- فتح وملفات DXF/DWG.
+- تقارير بصيغة .osa.
+- OSABIM و IFC4.
 
 ## المتطلبات
-- أندرويد **7.0** أو أحدث (minSdk 24).
-- الإصدار الحالي: **0.32.0-beta35** (build 818) — نسخة بيتا.
+- أندرويد **7.0** أو أحدث.
 
 ## التركيب
 1. نزّل ملف APK من صفحة [الإصدارات](../../releases).
-2. افتح الملف اللي نزّلته. لو الأندرويد سأل، اسمح بالتركيب من المصدر ده (الإعدادات ← التطبيقات ← وصول خاص ← تركيب تطبيقات غير معروفة، واختار تطبيق الملفات أو المتصفح اللي بتنزّل منه).
-3. افتح التطبيق.
-4. الترخيص: التطبيق بيسجّل جهازك أول ما يتفتح. الترخيص المجاني **٣٠ يوم على جهاز واحد**، وبيبدأ من أول فتحة.
+2. افتح الملف اللي نزّلته. لو الأندرويد سأل، اسمح بالتركيب من المصدر ده (الإعدادات ← التطبيقات ← وصول خاص ← تركيب تطبيقات غير معروفة، واختار المتصفح أو مدير الملفات اللي نزّلت بيه).
+3. افتح التطبيق وابدأ الشغل.
 
-## الباقات
-- **مجاني:** ٣٠ يوم على جهاز واحد.
-- **سنوي** و **مدى الحياة:** معروضين جوه التطبيق بس لسه مش متاحين للشراء.
-
-## الدعم
-- بوت التليجرام: [@OSACAD_licence3_bot](https://t.me/OSACAD_licence3_bot)
-- أو بالرد على الإيميل اللي وصلك منه كود الترخيص.
+## المساعدة
+افتح issue هنا: [Issues](../../issues) — اكتب المشكلة أو السؤال وأرفق صورة الشاشة لو ينفع.
 
 ## الخصوصية
-[سياسة الخصوصية](https://osacad-licence.osacad.workers.dev/privacy)
+[سياسة الخصوصية](PRIVACY.md)
 
 ---
 
 # OSACAD — offline 2D CAD for Android
 
-OSACAD is a 2D CAD app for Android that works without an internet connection and works with DXF/DWG files. It is built for engineering work on site: draw, edit and review on a phone or tablet instead of being tied to a computer.
+OSACAD is a 2D CAD app for Android. It works without an internet connection and handles DXF/DWG files. It is built for engineering work on site: draw, edit and review on a phone or tablet instead of being tied to a computer.
 
 ## Who it is for
 Engineers, surveyors, technicians and contractors who need to draw or edit on the device on site, or where there is no internet.
 
+## What it does
+- 2D drawing and editing, offline.
+- Opens DXF/DWG files.
+- .osa reports.
+- OSABIM and IFC4.
+
 ## Requirements
-- Android **7.0** or newer (minSdk 24).
-- Current version: **0.32.0-beta35** (build 818) — beta.
+- Android **7.0** or newer.
 
 ## Install
 1. Download the APK from the [Releases](../../releases) page.
 2. Open the downloaded file. If Android asks, allow installing from this source (Settings → Apps → Special access → Install unknown apps, then pick the browser or file manager you downloaded with).
-3. Open the app.
-4. Licence: the app registers your device on first open. The free licence is **30 days on one device** and starts at first open.
+3. Open the app and start.
 
-## Plans
-- **Free:** 30 days on one device.
-- **Yearly** and **Lifetime:** shown in the app, not on sale yet.
-
-## Support
-- Telegram bot: [@OSACAD_licence3_bot](https://t.me/OSACAD_licence3_bot)
-- Or reply to the email the licence code came from.
+## Help
+Open an issue here: [Issues](../../issues) — describe the problem or question, and attach a screenshot if you can.
 
 ## Privacy
-[Privacy policy](https://osacad-licence.osacad.workers.dev/privacy)
+[Privacy policy](PRIVACY.md)
