@@ -2,6 +2,11 @@
 
 OSACAD est une application de CAO 2D pour Android. Elle fonctionne sans connexion internet et gère les fichiers DXF/DWG. Elle est faite pour le travail d'ingénierie sur le terrain : dessiner, modifier et vérifier sur un téléphone ou une tablette au lieu de rester attaché à un ordinateur.
 
+## Version actuelle
+**0.32.0-1040**
+
+- Page de la version : https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1040
+
 ## Pour qui
 Ingénieurs, géomètres, techniciens et entrepreneurs qui doivent dessiner ou modifier sur l'appareil, sur le terrain ou là où il n'y a pas d'internet.
 
@@ -32,6 +37,11 @@ Ouvrez une issue ici : [Issues](../../issues) — décrivez le problème ou la q
 
 OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشتغل من غير إنترنت، وبيتعامل مع ملفات DXF/DWG. معمول للشغل الهندسي في الموقع: ترسم وتعدّل وتراجع على الموبايل أو التابلت بدل ما تفضل مربوط بالكمبيوتر.
 
+## آخر إصدار
+**0.32.0-1040**
+
+- صفحة الإصدار: https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1040
+
 ## لمين
 مهندسين ومساحين وفنيين ومقاولين بيحتاجوا يرسموا أو يعدّلوا على الجهاز في الموقع، أو في مكان مفيش فيه نت.
 
@@ -61,6 +71,11 @@ OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشت
 # OSACAD — offline 2D CAD for Android
 
 OSACAD is a 2D CAD app for Android. It works without an internet connection and handles DXF/DWG files. It is built for engineering work on site: draw, edit and review on a phone or tablet instead of being tied to a computer.
+
+## Current release
+**0.32.0-1040**
+
+- Release page: https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1040
 
 ## Who it is for
 Engineers, surveyors, technicians and contractors who need to draw or edit on the device on site, or where there is no internet.
