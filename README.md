@@ -3,9 +3,9 @@
 OSACAD est une application de CAO 2D pour Android. Elle fonctionne sans connexion internet et gère les fichiers DXF/DWG. Elle est faite pour le travail d'ingénierie sur le terrain : dessiner, modifier et vérifier sur un téléphone ou une tablette au lieu de rester attaché à un ordinateur.
 
 ## Version actuelle
-**0.32.0-1040**
+**0.32.0-1261**
 
-- Page de la version : https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1040
+- Page de la version : https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1261
 
 ## Pour qui
 Ingénieurs, géomètres, techniciens et entrepreneurs qui doivent dessiner ou modifier sur l'appareil, sur le terrain ou là où il n'y a pas d'internet.
@@ -21,7 +21,7 @@ Ingénieurs, géomètres, techniciens et entrepreneurs qui doivent dessiner ou m
 - Android **7.0** ou plus récent.
 
 ## Installation
-1. Téléchargez le fichier APK depuis la page [Releases](../../releases).
+1. Téléchargez le fichier APK depuis la page de téléchargement : https://osacad-download.osacad.workers.dev/dl
 2. Ouvrez le fichier téléchargé. Si Android le demande, autorisez l'installation depuis cette source (Paramètres → Applications → Accès spéciaux → Installer des applications inconnues, puis choisissez le navigateur ou le gestionnaire de fichiers utilisé pour le téléchargement).
 3. Ouvrez l'application et commencez.
 
@@ -38,9 +38,9 @@ Ouvrez une issue ici : [Issues](../../issues) — décrivez le problème ou la q
 OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشتغل من غير إنترنت، وبيتعامل مع ملفات DXF/DWG. معمول للشغل الهندسي في الموقع: ترسم وتعدّل وتراجع على الموبايل أو التابلت بدل ما تفضل مربوط بالكمبيوتر.
 
 ## آخر إصدار
-**0.32.0-1040**
+**0.32.0-1261**
 
-- صفحة الإصدار: https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1040
+- صفحة الإصدار: https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1261
 
 ## لمين
 مهندسين ومساحين وفنيين ومقاولين بيحتاجوا يرسموا أو يعدّلوا على الجهاز في الموقع، أو في مكان مفيش فيه نت.
@@ -56,7 +56,7 @@ OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشت
 - أندرويد **7.0** أو أحدث.
 
 ## التركيب
-1. نزّل ملف APK من صفحة [الإصدارات](../../releases).
+1. نزّل ملف APK من صفحة التحميل: https://osacad-download.osacad.workers.dev/dl
 2. افتح الملف اللي نزّلته. لو الأندرويد سأل، اسمح بالتركيب من المصدر ده (الإعدادات ← التطبيقات ← وصول خاص ← تركيب تطبيقات غير معروفة، واختار المتصفح أو مدير الملفات اللي نزّلت بيه).
 3. افتح التطبيق وابدأ الشغل.
 
@@ -73,9 +73,9 @@ OSACAD تطبيق رسم ثنائي الأبعاد للأندرويد، بيشت
 OSACAD is a 2D CAD app for Android. It works without an internet connection and handles DXF/DWG files. It is built for engineering work on site: draw, edit and review on a phone or tablet instead of being tied to a computer.
 
 ## Current release
-**0.32.0-1040**
+**0.32.0-1261**
 
-- Release page: https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1040
+- Release page: https://github.com/livyer28-cpu/osacad-downloads/releases/tag/v0.32.0-1261
 
 ## Who it is for
 Engineers, surveyors, technicians and contractors who need to draw or edit on the device on site, or where there is no internet.
@@ -91,7 +91,7 @@ Engineers, surveyors, technicians and contractors who need to draw or edit on th
 - Android **7.0** or newer.
 
 ## Install
-1. Download the APK from the [Releases](../../releases) page.
+1. Download the APK from the download page: https://osacad-download.osacad.workers.dev/dl
 2. Open the downloaded file. If Android asks, allow installing from this source (Settings → Apps → Special access → Install unknown apps, then pick the browser or file manager you downloaded with).
 3. Open the app and start.
 
